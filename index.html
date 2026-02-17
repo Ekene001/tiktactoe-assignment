@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- create a container and the a game board container with divs
+    as cell(all having specific ID's and then finally a button to restart the game) -->
+
+    <div class="container">
+      <h1>Simple Tic Tac Toe Game</h1>
+
+      <form action="">
+        <div>
+            <label for="name">Player 1 Name:</label>
+          <input
+            type="text"
+            name="name"
+            id="PlayerName1"
+            placeholder="Please Input name"
+          />
+        </div>
+        <div>
+            <label for="name">Player 2 Name:</label>
+          <input
+            type="text"
+            name="name"
+            id="PlayerName2"
+            placeholder="Please input name"
+          />
+        </div>
+      </form>
+      <p id="status"></p>
+      <div class="gameboard">
+        <div class="cells" id="cell-1"></div>
+        <div class="cells" id="cell-2"></div>
+        <div class="cells" id="cell-3"></div>
+        <div class="cells" id="cell-4"></div>
+        <div class="cells" id="cell-5"></div>
+        <div class="cells" id="cell-6"></div>
+        <div class="cells" id="cell-7"></div>
+        <div class="cells" id="cell-8"></div>
+        <div class="cells" id="cell-9"></div>
+      </div>
+      <button id="restart">Restart Game</button>
+    </div>
+
+    <script src="script2.js"></script>
+  </body>
+</html>
